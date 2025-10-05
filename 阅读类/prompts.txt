@@ -1,0 +1,27 @@
+阅读类（温润 · 柔光 · 沉静 · 治愈）
+关键词特征： 木纹、纸张、柔光、书页、茶、下午阳光
+主题：思考、阅读、自省、心灵放松
+
+🎨 图1：午后书桌
+提示词：
+
+warm sunlight falling on wooden desk with open book and cup of tea, dust particles floating, cozy atmosphere, soft tone, cinematic lighting, --ar 16:9 --style film
+
+🎨 图2：流动的文字
+提示词：
+
+letters dissolving into golden light flowing over pages, concept of reading connecting knowledge, magical realism aesthetic, warm background, --ar 16:9
+
+🎨 图3：夜读者
+提示词：
+
+person reading under soft lamp light by window at night, rain outside, peaceful and introspective mood, realistic lighting, --ar 16:9
+
+🎨 图4：书海漂流
+提示词：
+
+surreal scene of small boat sailing on ocean made of book pages, dreamy tone, smooth texture, warm pastel colors, --ar 16:9 --v 5
+
+✅ 整体风格调性控制
+palette：#F6E2C3、#E8D8B5、#CBB294
+mood：warm · reflective · gentle · poetic

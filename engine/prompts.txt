@@ -1,0 +1,37 @@
+To maintain consistency in style for future images, here are some useful prompt elements that you can use:
+
+1. Palette (色调)
+
+Primary Palette: #0A192F (Deep Navy), #64FFDA (Cyan), #112240 (Dark Blue)
+
+Alternative Palette: #F6E2C3 (Warm Beige), #E8D8B5 (Light Sand), #CBB294 (Muted Gold)
+
+Tone: Cool and futuristic for tech-related themes; warm and reflective for calm, meditative themes.
+
+2. Mood (氛围)
+
+Tech/Futuristic Mood: Dynamic, intelligent, slightly mysterious, high-tech, data-driven, energetic.
+
+Calm/Reflective Mood: Warm, reflective, gentle, poetic, meditative, serene, harmonious.
+
+Abstract/Avant-Garde Mood: Artistic, experimental, with bold contrasts, and unique compositions.
+
+3. Composition Elements (构图元素)
+
+Shapes: Digital grids, concentric circles, sharp angles, abstract patterns, glowing elements, metallic textures.
+
+Symbolism: Magnifying glasses, compasses, gears, grids, neural networks, binary code, glowing data streams.
+
+Lighting: Smooth and cinematic lighting for calm, soft gradients for a reflective mood, sharp, glowing light streaks for futuristic tech.
+
+4. Context (背景和主题)
+
+Tech/Financial Themes: Candlestick charts, glowing data points, financial grids, abstract representations of algorithms or strategies, digital interfaces.
+
+Exploration/Precision: Magnification, fine detail, symbols of measurement, time, and intelligence like compasses, clocks, or lasers.
+
+5. Textures and Effects (纹理和效果)
+
+Textures: Rough metallic finishes, smooth glass, soft gradients, high-tech glowing elements.
+
+Effects: Glowing highlights, lens flares, transparency effects, light trails, and bokeh for depth.

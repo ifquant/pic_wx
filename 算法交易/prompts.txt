@@ -1,0 +1,27 @@
+量化编程类（科技 · 智能 · 未来感 · Alpha能量）
+关键词特征： 数字流、代码矩阵、蓝黑银、α透明层、能量场、光粒子
+主旨：算法、并行、智能、探索、指数变化
+
+🎨 图1：代码星河
+提示词：
+
+flowing digital data streams forming a galaxy, blue and cyan tones, high-tech sense, deep space background, glowing alpha transparency effect, --ar 16:9 --style cinematic --v 6
+
+🎨 图2：量化引擎
+提示词：
+
+abstract 3D data network core rotating, particles and grids, futuristic energy flow, alpha glow, metallic blue color scheme, --ar 16:9 --style cyberpunk
+
+🎨 图3：并行的心跳
+提示词：
+
+abstract waveforms and circuits merging with human heartbeat line, symbol of logic and life, technological art, transparency effects, --ar 16:9
+
+🎨 图4：算法之门
+提示词：
+
+glowing portal made of binary digits, matrix rain, human figure entering light gate, representing AI exploration, cyber-futuristic atmosphere, --ar 16:9 --v 6
+
+✅ 调性控制
+palette：#0A192F、#64FFDA、#112240
+mood：dynamic · intelligent · futuristic · slightly mysterious

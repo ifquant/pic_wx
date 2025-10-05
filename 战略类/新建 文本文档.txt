@@ -1,0 +1,44 @@
+ 一、战略类（哲学 · 认知 · 深邃 · 大道至简）
+关键词特征： 深沉、宇宙、思考、秩序、渐进、空灵、东方哲思
+
+适合概念：思考人生 / 世界逻辑 / 技术本质 / 自由与命运
+
+🎨 图1：意识之海
+提示词：
+
+a vast cosmic ocean rising from human brain silhouette, glowing neural currents, calm deep blue and silver tones, symbol of thought and cognition, minimalism style, smooth lighting, --ar 16:9 --style cinematic --v 6
+
+中文提示：
+
+从人脑的剪影中浮现出浩瀚宇宙海洋，光流代表意识，蓝银色柔光，象征认知与思维的深邃。
+
+🎨 图2：时间之塔
+提示词：
+
+endless spiral tower made of light particles, symbolizing time and logic, minimalist concept art, gradient from dark space to bright horizon, futuristic and philosophical composition, --ar 16:9
+
+中文提示：
+
+光点构成的螺旋塔，象征时间与逻辑，从黑暗到光明，简约哲理风格。
+
+🎨 图3：思维的秩序
+提示词：
+
+geometric lines forming abstract brain, order emerging from chaos, soft gradient background, harmony of structure and void, philosophical atmosphere, --ar 16:9 --style minimalism
+
+中文提示：
+
+几何线条勾勒抽象大脑，秩序从混沌中生出，留白意识，哲学感极强。
+
+🎨 图4：遥望自由
+提示词：
+
+single figure standing on cliff overlooking giant luminous horizon, feeling of infinite freedom and calm, simple composition, faint clouds, pale orange glow, minimalist photo-realism, --ar 16:9 --v 6
+
+中文提示：
+
+一人立于悬崖俯瞰光明地平线，象征自由与思索，极简风格，光雾柔和。
+
+✅ 整体风格调性控制
+base color palette：#001F3F (深蓝) + #F4F4F4 (淡灰)
+mood：calm · meditative · cosmic · philosophical
